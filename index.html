@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Estudiantes</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Conecta Empleo</h1>
+    <nav>
+      <a href="index.html" class="activo">Estudiantes</a>
+      <a href="profesionales.html">Profesionales</a>
+      <a href="cambio.html">Cambio de sector</a>
+      <button class="boton-secundario" onclick="textoGrande()">A+</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="titulo-seccion">
+      <h2>Hola Valeria, busquemos tu primera oportunidad</h2>
+      <p>Mira qué te falta aprender, revisa los requisitos antes de postular y guarda tus fechas.</p>
+    </section>
+
+    <div class="contenedor">
+      <div class="columna-grande">
+
+        <!-- Funcionalidad 1: ruta de competencias -->
+        <section class="tarjeta">
+          <h3>Mi ruta de competencias</h3>
+          <label for="puesto">¿A qué puesto quieres llegar?</label>
+          <select id="puesto">
+            <option>Analista de datos junior</option>
+          </select>
+          <p>Tienes <b>3 de 5</b> competencias</p>
+          <div class="barra"><div style="width: 60%"></div></div>
+          <p>
+            <span class="verde">✓ Excel</span> &nbsp;
+            <span class="verde">✓ SQL básico</span> &nbsp;
+            <span class="verde">✓ Estadística</span> &nbsp;
+            <span class="rojo">✗ Power BI</span> &nbsp;
+            <span class="rojo">✗ Python</span>
+          </p>
+
+          <div class="oferta">
+            <span class="etiqueta-ia">Sugerido por IA</span>
+            <h4>Curso: Power BI desde cero (12 h, gratis)</h4>
+            <p class="porque">¿Por qué? Te falta Power BI y lo piden en muchas prácticas de datos.</p>
+            <button class="boton" onclick="aceptarCurso()">Agregar a mi ruta</button>
+            <button class="boton-secundario" onclick="rechazarCurso()">No me interesa</button>
+            <p class="mensaje" id="msgCurso"></p>
+          </div>
+        </section>
+
+        <!-- Funcionalidad 2: verificar requisitos -->
+        <section class="tarjeta">
+          <h3>Prácticas para ti</h3>
+          <div class="oferta">
+            <h4>Practicante de Analítica de Datos</h4>
+            <p class="detalle">Minera Andina · Lima · Híbrido · S/ 1400 · <span class="rojo">Cierra el 18 dic.</span></p>
+            <p>Requisitos: últimos ciclos, Excel, SQL y Power BI
+              <a href="#" onclick="verTermino(); return false;">(¿qué es Power BI?)</a>
+            </p>
+            <p class="porque" id="termino" style="display:none">Power BI es un programa para hacer reportes y gráficos con datos.</p>
+
+            <p><b>Antes de postular, marca lo que cumples:</b></p>
+            <label><input type="checkbox" class="req"> Estoy en últimos ciclos</label>
+            <label><input type="checkbox" class="req"> Sé Excel</label>
+            <label><input type="checkbox" class="req"> Sé SQL básico</label>
+            <label><input type="checkbox" class="req"> Sé Power BI</label>
+            <br>
+            <button class="boton" onclick="verificarRequisitos()">Verificar requisitos</button>
+            <button class="boton-secundario" onclick="guardarFecha()">Guardar fecha</button>
+            <p class="mensaje" id="msgRequisitos"></p>
+          </div>
+        </section>
+      </div>
+
+      <!-- Funcionalidad 3: fechas guardadas -->
+      <aside class="columna-chica">
+        <section class="tarjeta">
+          <h3>Mis fechas límite</h3>
+          <ul id="listaFechas">
+            <li>Programa de Mentoría UPC - faltan 9 días</li>
+          </ul>
+          <p class="mensaje" id="msgFecha"></p>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    Conecta Empleo - Proyecto HCI for UX Design - U20251G859
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

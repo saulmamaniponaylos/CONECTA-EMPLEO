@@ -1,0 +1,303 @@
+/* Conecta Empleo - estilos */
+/* Colores: 60% gris claro, 30% azul marino, 10% verde */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #F5F7FA;
+  color: #222;
+  line-height: 1.5;
+}
+
+/* ----- cabecera ----- */
+header {
+  background-color: #1E3A5F;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 15px;
+  padding: 6px 10px;
+  border-radius: 6px;
+}
+
+nav a:hover {
+  background-color: #2f5582;
+}
+
+nav a.activo {
+  background-color: white;
+  color: #1E3A5F;
+  font-weight: bold;
+}
+
+/* ----- contenido ----- */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.titulo-seccion h2 {
+  color: #1E3A5F;
+  margin-bottom: 5px;
+}
+
+.titulo-seccion p {
+  color: #555;
+  margin-top: 0;
+}
+
+.contenedor {
+  display: flex;
+  gap: 20px;
+}
+
+.columna-grande {
+  flex: 2;
+}
+
+.columna-chica {
+  flex: 1;
+}
+
+.tarjeta {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+.tarjeta h3 {
+  color: #1E3A5F;
+  margin-top: 0;
+}
+
+.oferta {
+  border: 1px solid #e3e3e3;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.oferta h4 {
+  margin: 0 0 5px 0;
+  color: #1E3A5F;
+}
+
+.detalle {
+  font-size: 14px;
+  color: #555;
+}
+
+/* botones */
+.boton {
+  background-color: #0B7A55;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.boton:hover {
+  background-color: #085C40;
+}
+
+.boton-secundario {
+  background-color: white;
+  color: #1E3A5F;
+  border: 2px solid #1E3A5F;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:focus, a:focus, input:focus, select:focus, textarea:focus {
+  outline: 3px solid #E08A00;
+}
+
+/* etiqueta de IA */
+.etiqueta-ia {
+  background-color: #F0E8F8;
+  color: #5B2C83;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 10px;
+}
+
+.porque {
+  background-color: #F5F7FA;
+  font-size: 14px;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* mensajes */
+.mensaje {
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #E6F4EE;
+  color: #085C40;
+  font-weight: bold;
+  display: none;
+}
+
+.mensaje.error {
+  background-color: #FDECE7;
+  color: #A3330F;
+}
+
+.verde {
+  color: #0B7A55;
+  font-weight: bold;
+}
+
+.rojo {
+  color: #A3330F;
+  font-weight: bold;
+}
+
+/* barra de progreso */
+.barra {
+  background-color: #E6EDF5;
+  height: 10px;
+  border-radius: 10px;
+}
+
+.barra div {
+  background-color: #0B7A55;
+  height: 10px;
+  border-radius: 10px;
+}
+
+/* formularios */
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+input[type="text"], input[type="email"], select, textarea {
+  width: 100%;
+  padding: 9px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* tabla comparativa */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #1E3A5F;
+  color: white;
+}
+
+/* pasos */
+.pasos {
+  display: flex;
+  gap: 5px;
+  margin-bottom: 10px;
+}
+
+.pasos span {
+  flex: 1;
+  text-align: center;
+  background-color: #eee;
+  padding: 6px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.pasos span.actual {
+  background-color: #1E3A5F;
+  color: white;
+}
+
+.microfono {
+  background-color: #0B7A55;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #1E3A5F;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+}
+
+/* texto grande (accesibilidad) */
+body.grande {
+  font-size: 19px;
+}
+
+/* ----- celular ----- */
+@media (max-width: 768px) {
+  .contenedor {
+    flex-direction: column;
+  }
+
+  header {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  nav a {
+    margin-left: 0;
+    display: inline-block;
+    font-size: 14px;
+  }
+
+  .boton, .boton-secundario {
+    width: 100%;
+    margin-bottom: 6px;
+  }
+}
+
+textarea {
+  font-family: Arial, sans-serif;
+}
+
+@media (max-width: 768px) {
+  nav .boton-secundario {
+    width: auto;
+  }
+}

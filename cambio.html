@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Cambio de sector</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Conecta Empleo</h1>
+    <nav>
+      <a href="index.html">Estudiantes</a>
+      <a href="profesionales.html">Profesionales</a>
+      <a href="cambio.html" class="activo">Cambio de sector</a>
+      <button class="boton-secundario" onclick="textoGrande()">A+</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="titulo-seccion">
+      <h2>¿A qué otro sector puedes llevar lo que ya sabes?</h2>
+      <p>Cuéntanos tu experiencia hablando o escribiendo.</p>
+    </section>
+
+    <div class="contenedor">
+      <div class="columna-grande">
+
+        <!-- Funcionalidad 1: asistente de voz que busca sectores -->
+        <section class="tarjeta">
+          <h3>Asistente <span class="etiqueta-ia">IA - voz o texto</span></h3>
+          <button class="microfono" onclick="hablar()" title="Hablar">🎤</button>
+          <span id="estadoMic">Pulsa el micrófono o escribe abajo</span>
+          <label for="experiencia">Tu experiencia (puedes corregir el texto)</label>
+          <textarea id="experiencia" rows="3"></textarea>
+          <br><br>
+          <button class="boton" onclick="buscarSectores()">Buscar sectores</button>
+          <p class="mensaje" id="msgSectores"></p>
+          <div id="sectores"></div>
+        </section>
+
+        <!-- Funcionalidad 2: postulación en pasos -->
+        <section class="tarjeta">
+          <h3>Postular en 3 pasos</h3>
+          <p class="detalle">Oferta: Asesor comercial de seguros - Arequipa. Tus datos ya están cargados.</p>
+          <div class="pasos">
+            <span id="p1" class="actual">1. Mis datos</span>
+            <span id="p2">2. Experiencia</span>
+            <span id="p3">3. Enviar</span>
+          </div>
+
+          <div id="paso1">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" value="Jorge Quispe">
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" value="jorge.quispe@">
+          </div>
+
+          <div id="paso2" style="display:none">
+            <p><b>¿Qué sabes hacer?</b></p>
+            <label><input type="checkbox" checked> Atención al cliente</label>
+            <label><input type="checkbox" checked> Manejo de caja</label>
+            <label><input type="checkbox"> Ventas</label>
+          </div>
+
+          <div id="paso3" style="display:none">
+            <p>Revisa tus datos antes de enviar:</p>
+            <p id="resumen"></p>
+          </div>
+
+          <br>
+          <button class="boton-secundario" onclick="atras()">Atrás</button>
+          <button class="boton" id="btnSiguiente" onclick="siguiente()">Siguiente</button>
+          <p class="mensaje" id="msgPostular"></p>
+        </section>
+      </div>
+
+      <!-- Funcionalidad 3: privacidad -->
+      <aside class="columna-chica">
+        <section class="tarjeta">
+          <h3>Mi privacidad</h3>
+          <p class="detalle">Tú decides quién ve tus datos.</p>
+          <label><input type="checkbox" checked onchange="cambioPrivacidad()"> Las empresas donde postulo ven mi CV</label>
+          <label><input type="checkbox" onchange="cambioPrivacidad()"> Aparecer en búsquedas de reclutadores</label>
+          <label><input type="checkbox" onchange="cambioPrivacidad()"> Mostrar mis documentos académicos</label>
+          <label><input type="checkbox" checked onchange="cambioPrivacidad()"> La IA puede usar mi historial</label>
+          <p class="mensaje" id="msgPrivacidad"></p>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer>
+    Conecta Empleo - Proyecto HCI for UX Design - U20251G859
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conecta Empleo - Profesionales</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>Conecta Empleo</h1>
+    <nav>
+      <a href="index.html">Estudiantes</a>
+      <a href="profesionales.html" class="activo">Profesionales</a>
+      <a href="cambio.html">Cambio de sector</a>
+      <button class="boton-secundario" onclick="textoGrande()">A+</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="titulo-seccion">
+      <h2>Ofertas según tu experiencia</h2>
+      <p>Filtra, compara las ofertas y revisa cómo van tus postulaciones.</p>
+    </section>
+
+    <!-- Funcionalidad 1: filtros -->
+    <section class="tarjeta">
+      <h3>Buscar ofertas</h3>
+      <label for="modalidad">Modalidad</label>
+      <select id="modalidad">
+        <option value="todas">Todas</option>
+        <option value="Híbrido">Híbrido</option>
+        <option value="Remoto">Remoto</option>
+        <option value="Presencial">Presencial</option>
+      </select>
+      <label for="sueldo">Sueldo mínimo</label>
+      <select id="sueldo">
+        <option value="0">Cualquiera</option>
+        <option value="8000">S/ 8000</option>
+        <option value="10000">S/ 10000</option>
+      </select>
+      <br><br>
+      <button class="boton" onclick="filtrar()">Buscar</button>
+    </section>
+
+    <div class="contenedor">
+      <div class="columna-grande">
+        <section class="tarjeta">
+          <h3>Recomendadas para ti <span class="etiqueta-ia">Recomendado por IA</span></h3>
+          <p class="detalle">Ordenadas por compatibilidad con tu perfil. Puedes ocultar las que no te sirvan.</p>
+          <div id="ofertas"></div>
+          <p class="mensaje" id="msgOfertas"></p>
+        </section>
+      </div>
+
+      <!-- Funcionalidad 3: estado de postulaciones -->
+      <aside class="columna-chica">
+        <section class="tarjeta">
+          <h3>Mis postulaciones</h3>
+          <div class="oferta">
+            <h4>Jefe de Proyectos TI</h4>
+            <p class="detalle">Código: CE-48213</p>
+            <div class="pasos">
+              <span>Enviada</span>
+              <span>Revisada</span>
+              <span class="actual">Entrevista</span>
+              <span>Resultado</span>
+            </div>
+          </div>
+          <div id="misPostulaciones"></div>
+        </section>
+      </aside>
+    </div>
+
+    <!-- Funcionalidad 2: comparador -->
+    <section class="tarjeta">
+      <h3>Comparar ofertas</h3>
+      <p class="detalle" id="textoComparar">Marca "Comparar" en dos ofertas para verlas juntas.</p>
+      <table id="tablaComparar" style="display:none">
+        <thead>
+          <tr id="filaTitulos"></tr>
+        </thead>
+        <tbody id="cuerpoTabla"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    Conecta Empleo - Proyecto HCI for UX Design - U20251G859
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
