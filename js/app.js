@@ -1,7 +1,6 @@
-// Conecta Empleo - interacciones
-// Nota: la IA y la voz son simuladas para el prototipo
+// la IA y el microfono son simulados
 
-// mostrar un mensaje en pantalla
+// muestra un mensaje
 function mostrarMensaje(id, texto, esError) {
   let msg = document.getElementById(id);
   msg.textContent = texto;
@@ -13,15 +12,21 @@ function mostrarMensaje(id, texto, esError) {
   }
 }
 
-// boton A+ para agrandar el texto
+// boton A+
 function textoGrande() {
   document.body.classList.toggle("grande");
 }
 
-/* ========== PANTALLA 1: ESTUDIANTES ========== */
+// pantalla de estudiantes
 
 function aceptarCurso() {
   mostrarMensaje("msgCurso", "Listo, el curso se agregó a tu ruta.");
+  document.getElementById("btnDeshacer").style.display = "inline";
+}
+
+function deshacerCurso() {
+  mostrarMensaje("msgCurso", "Se quitó el curso de tu ruta.");
+  document.getElementById("btnDeshacer").style.display = "none";
 }
 
 function rechazarCurso() {
@@ -60,7 +65,7 @@ function guardarFecha() {
   mostrarMensaje("msgFecha", "Guardado. Te avisaremos 3 días antes.");
 }
 
-/* ========== PANTALLA 2: PROFESIONALES ========== */
+// pantalla de profesionales
 
 let ofertas = [
   { nombre: "Jefe de Proyectos de Minería", empresa: "Minera Andina", modalidad: "Híbrido", sueldo: 11500, ciudad: "Lima", beneficios: "EPS y bono", compatible: 92, porque: "Coincide con tus 8 años en proyectos y prefieres híbrido." },
@@ -162,10 +167,9 @@ function comparar(i, check) {
   document.getElementById("cuerpoTabla").innerHTML = cuerpo;
 }
 
-// cargar ofertas al abrir la pagina de profesionales
 mostrarOfertas(ofertas);
 
-/* ========== PANTALLA 3: CAMBIO DE SECTOR ========== */
+// pantalla de cambio de sector
 
 function hablar() {
   document.getElementById("estadoMic").textContent = "Escuchando...";

@@ -1,5 +1,4 @@
-/* Conecta Empleo - estilos */
-/* Colores: 60% gris claro, 30% azul marino, 10% verde */
+/* colores: gris claro 60%, azul 30%, verde 10% */
 
 * {
   box-sizing: border-box;
@@ -13,7 +12,7 @@ body {
   line-height: 1.5;
 }
 
-/* ----- cabecera ----- */
+/* cabecera */
 header {
   background-color: #1E3A5F;
   color: white;
@@ -47,7 +46,7 @@ nav a.activo {
   font-weight: bold;
 }
 
-/* ----- contenido ----- */
+/* contenido */
 main {
   max-width: 1100px;
   margin: 0 auto;
@@ -264,12 +263,12 @@ footer {
   font-size: 14px;
 }
 
-/* texto grande (accesibilidad) */
+/* texto grande */
 body.grande {
   font-size: 19px;
 }
 
-/* ----- celular ----- */
+/* celular */
 @media (max-width: 768px) {
   .contenedor {
     flex-direction: column;

@@ -27,7 +27,7 @@
     <div class="contenedor">
       <div class="columna-grande">
 
-        <!-- Funcionalidad 1: ruta de competencias -->
+        <!-- ruta de competencias -->
         <section class="tarjeta">
           <h3>Mi ruta de competencias</h3>
           <label for="puesto">¿A qué puesto quieres llegar?</label>
@@ -50,11 +50,12 @@
             <p class="porque">¿Por qué? Te falta Power BI y lo piden en muchas prácticas de datos.</p>
             <button class="boton" onclick="aceptarCurso()">Agregar a mi ruta</button>
             <button class="boton-secundario" onclick="rechazarCurso()">No me interesa</button>
+            <button class="boton-secundario" id="btnDeshacer" onclick="deshacerCurso()" style="display:none">Deshacer</button>
             <p class="mensaje" id="msgCurso"></p>
           </div>
         </section>
 
-        <!-- Funcionalidad 2: verificar requisitos -->
+        <!-- verificar requisitos -->
         <section class="tarjeta">
           <h3>Prácticas para ti</h3>
           <div class="oferta">
@@ -78,7 +79,7 @@
         </section>
       </div>
 
-      <!-- Funcionalidad 3: fechas guardadas -->
+      <!-- fechas guardadas -->
       <aside class="columna-chica">
         <section class="tarjeta">
           <h3>Mis fechas límite</h3>
